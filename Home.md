@@ -16,6 +16,8 @@ To get started, Just clone the repo, and execute ./sdn-start.sh to start all the
 then login to the application using http://docker-host:9090/nerd-client 
 (admin, admin ) is the default username and password.
 
+It may take a while to download all the container images for the first time. Please don't interrupt this process of downloading docker images.
+
 ## Start a mininet simulation 
 ./mn-docker-lin-50-start.sh to start a mininet linear topology with 50 switches.
 Go to http://docker-host:9090/connectivity   to see the topology on the client.
