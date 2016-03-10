@@ -19,6 +19,11 @@ then login to the application using http://docker-host:9090/nerd-client
 It may take a while to download all the container images for the first time. Please don't interrupt this process of downloading docker images.
 
 ## Start a mininet simulation 
+Before starting the script please execute this command once
+
+sudo modprobe openvswitch
+
+
 ./mn-docker-lin-50-start.sh to start a mininet linear topology with 50 switches.
 Go to http://docker-host:9090/connectivity   to see the topology on the client.
 
