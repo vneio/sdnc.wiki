@@ -7,7 +7,7 @@ SDN Controller is built on  Intel DPDK technology, Redis, Clojure, Graphite and 
 It is the first SDN Controller built on Intel DPDK technology and has very fast packet processing capabilities compared to other controllers that are based on JAVA, Python or Ruby.
 
 ## Pre-requisites
-Docker Host 
+Docker on a Linux Host or Mac 
 
 
 ## Get Started
@@ -24,7 +24,7 @@ Before starting the script please execute this command once
 sudo modprobe openvswitch
 
 
-./mn-docker-lin-50-start.sh to start a mininet linear topology with 50 switches.
+./mn-docker-lin-50-start.sh to start a mininet with linear topology consisting of 50 switches.
 Go to http://docker-host:9090/connectivity   to see the topology on the client.
 
 execute pingall on mininet to discover the connections between switches and hosts.
